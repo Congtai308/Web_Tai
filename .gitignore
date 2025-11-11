@@ -1,0 +1,4 @@
+printf "node_modules/\n.next/\ndist/\nbuild/\n.env*\n" >> .gitignore
+git add .gitignore
+git commit -m "chore: ignore node_modules"
+# (sau đó filter-repo/BFG để xóa khỏi lịch sử, rồi force-push)
